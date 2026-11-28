@@ -1,7 +1,7 @@
 {
   "qq_number": "2716376112",
   "group_number": "1107602724",
-  "updated_at": "2026-11-28T01:27:57+00:00",
+  "updated_at": "2026-11-28T01:29:29+00:00",
   "skins": [
     {
       "name": "小红书@音符曲の四幸葉",
@@ -37,6 +37,13 @@
       "thumb": "四幸葉彩.bds_py_26_light_thumb.png",
       "full": "四幸葉彩.bds_py_26_light_thumb.png",
       "file_id": "50176665"
+    },
+    {
+      "name": "音符曲の栖风漫白",
+      "file": "栖风漫白.bdi",
+      "thumb": "栖风漫白.bdi_py_26_light_thumb.png",
+      "full": "栖风漫白.bdi_py_26_light_thumb.png",
+      "file_id": "52024984"
     }
   ]
 }
