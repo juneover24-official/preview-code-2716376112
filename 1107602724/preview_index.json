@@ -1,7 +1,7 @@
 {
   "qq_number": "2716376112",
   "group_number": "1107602724",
-  "updated_at": "2026-12-05T08:24:10+00:00",
+  "updated_at": "2026-12-08T06:28:54+00:00",
   "skins": [
     {
       "name": "小红书@音符曲の四幸葉",
@@ -51,6 +51,13 @@
       "thumb": "Rynova.bds_py_26_light_thumb.png",
       "full": "Rynova.bds_py_26_light_thumb.png",
       "file_id": "52275738"
+    },
+    {
+      "name": "音符曲のRynova",
+      "file": "Rynova.bdi",
+      "thumb": "Rynova.bdi_py_26_light_thumb.png",
+      "full": "Rynova.bdi_py_26_light_thumb.png",
+      "file_id": "52275737"
     }
   ]
 }
